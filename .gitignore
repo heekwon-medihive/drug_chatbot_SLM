@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 가상환경
+drug_chatbot_data/bin/
+drug_chatbot_data/lib/
+drug_chatbot_data/include/
+drug_chatbot_data/pyvenv.cfg
+
+# 환경 변수
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# 임시 파일
+*.tmp
+*.temp
